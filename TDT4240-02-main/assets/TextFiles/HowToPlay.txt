@@ -1,0 +1,28 @@
+When you Are in a Game:
+- You can pause or quit the game at any time
+
+Singleplayer
+You are playing against a computer
+ - The computer randomly chooses a character
+ - Your goal is to guess which character it chose
+How to Play:
+1. Choose a question from a predefined list
+2. Click "Send" to ask the computer
+3. The computer answers with "Yes" or "No"
+4. Based on the answer, cross out the characters it   cant be
+5. Eventually, only one character should remain
+6. Make your final guess
+    a. If you're right, you win
+    b. If not, you lose
+
+Multiplayer
+You are playing against a friends
+How to Play:
+1. First, choose a character for your friend to guess
+2. Take turn asking custom questions. Click "Send" to send your question
+3. After each question
+    a. Your opponent answers "Yes" or "No"
+    b. You use that answer to eliminate characters
+4. When you're confident, make your final guess
+5. The first player to guess the correct character wins
+

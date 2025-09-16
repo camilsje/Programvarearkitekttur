@@ -1,0 +1,25 @@
+ Open the App: Choose between multiplayer or singleplayer.
+ - Singleplayer: Play against a computer
+ - Multiplayer: Play against a friend.
+
+ Singleplayer
+ 1. Click on Singleplayer
+ 2. Type an existing username or create a new one
+ 3. After entering the username, click Continue
+ 4. The game will start
+
+ Multiplayer
+ 1. Click on Multiplayer
+ 2. You will have two options:
+    a. Create a Game
+    b. Join a Game
+
+ 3. Creating a Game:
+    a. If you choose Create a Game, a PIN code will be generated.
+    b. Share this PIN code with friends.
+
+ 4. Joining a Game:
+    a. If you choose Join a Game, you will need to enter a Game PIN.
+    b. Type the PIN code you received from your friend.
+    c. Click Join Game.
+

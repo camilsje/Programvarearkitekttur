@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "844069819124",
+    "project_id": "guess-who-cecd6",
+    "storage_bucket": "guess-who-cecd6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:844069819124:android:93d12b065e9074137244a1",
+        "android_client_info": {
+          "package_name": "com.badlogic.guesswho"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmU7i-37bsuRQ9mUn4EtluMnHC9dKM9iI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
