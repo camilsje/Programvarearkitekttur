@@ -53,31 +53,31 @@ Alternatively, you can run it natively on your Android device, either via USB or
 
 | Login view                                                         | Choose multiplayer or single player                               |
 |--------------------------------------------------------------------|-------------------------------------------------------------------|
-| <img src="assets/Figma/loginview.png" alt="alt text" width="250"/> | <img src="assets/Figma/gamemode.png" alt="alt text" width="250"/> |
+| <img src="TDT4240-02-main/assets/Figma/loginview.png" alt="alt text" width="250"/> | <img src="TDT4240-02-main/assets/Figma/gamemode.png" alt="alt text" width="250"/> |
 
 | Start a game                                                       | Create a game                                                       |
 |--------------------------------------------------------------------|---------------------------------------------------------------------|
-| <img src="assets/Figma/startgame.png" alt="alt text" width="250"/> | <img src="assets/Figma/creategame.png" alt="alt text" width="250"/> |
+| <img src="TDT4240-02-main/assets/Figma/startgame.png" alt="alt text" width="250"/> | <img src="TDT4240-02-main/assets/Figma/creategame.png" alt="alt text" width="250"/> |
 
 | Join a game                                                       | Choose a character                                                       |
 |-------------------------------------------------------------------|--------------------------------------------------------------------------|
-| <img src="assets/Figma/joingame.png" alt="alt text" width="250"/> | <img src="assets/Figma/choosecharacter.png" alt="alt text" width="250"/> |
+| <img src="TDT4240-02-main/assets/Figma/joingame.png" alt="alt text" width="250"/> | <img src="TDT4240-02-main/assets/Figma/choosecharacter.png" alt="alt text" width="250"/> |
 
 | Multiplayer view - sending question                                | Multiplayer view - receiving question                              |
 |--------------------------------------------------------------------|--------------------------------------------------------------------|
-| <img src="assets/Figma/multiSend.png" alt="alt text" width="294"/> | <img src="assets/Figma/multiWait.png" alt="alt text" width="300"/> |
+| <img src="TDT4240-02-main/assets/Figma/multiSend.png" alt="alt text" width="294"/> | <img src="TDT4240-02-main/assets/Figma/multiWait.png" alt="alt text" width="300"/> |
 
 | Singleplayer view                                                     |                                                                 |
 |-----------------------------------------------------------------------| --------------------------------------------------------------- |
-| <img src="assets/Figma/single.png" alt="alt text" width="300"/> | |
+| <img src="TDT4240-02-main/assets/Figma/single.png" alt="alt text" width="300"/> | |
 
 | Guess character                                                | Leaderboard                                                          |
 |----------------------------------------------------------------|----------------------------------------------------------------------|
-| <img src="assets/Figma/guess.png" alt="alt text" width="294"/> | <img src="assets/Figma/leaderboard.png" alt="alt text" width="300"/> |
+| <img src="TDT4240-02-main/assets/Figma/guess.png" alt="alt text" width="294"/> | <img src="TDT4240-02-main/assets/Figma/leaderboard.png" alt="alt text" width="300"/> |
 
 | Loosing view                                                     | Winning view                                                     |
 |------------------------------------------------------------------|------------------------------------------------------------------|
-| <img src="assets/Figma/loosing.png" alt="alt text" width="294"/> | <img src="assets/Figma/winning.png" alt="alt text" width="300"/> |
+| <img src="TDT4240-02-main/assets/Figma/loosing.png" alt="alt text" width="294"/> | <img src="TDT4240-02-main/assets/Figma/winning.png" alt="alt text" width="300"/> |
 
 <a id="features"></a>
 
